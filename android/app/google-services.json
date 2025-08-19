@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "961033215917",
+    "project_id": "attenza1-c2ba7",
+    "storage_bucket": "attenza1-c2ba7.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:961033215917:android:27a25b7a2f2aa095a58b24",
+        "android_client_info": {
+          "package_name": "com.example.attenza"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBaZ2bPpu4VnpK6pMEaP-Uv740BbogK7r0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
